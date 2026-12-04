@@ -7,7 +7,7 @@ title: Home
 
   <div style="text-align:center; max-width: 920px; margin: 0 auto;">
     <p style="margin:0 0 8px 0; font-size:.95rem; letter-spacing:.04em; color:#e2e8f0;">
-      Team Orange · Old Dominion University · CS 410
+      Team Orange · Old Dominion University · CS410 & CS411W
     </p>
 
     <h1 style="margin: 0 0 10px 0; font-size: 3.2rem; line-height:1.05; color:#ffffff;">PatientPath</h1>
