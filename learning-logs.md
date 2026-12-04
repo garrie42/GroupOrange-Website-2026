@@ -60,7 +60,7 @@ frameborder="0"></iframe>
 style="position:relative; padding-bottom:129%; height:0; overflow:hidden; max-width:900px; margin:0 auto; border:1px solid #dbe7f3; border-radius:10px;">
 
 <iframe
-src="PASTE_GOOGLE_DOC_URL_HERE"
+src="https://docs.google.com/document/d/1d4cO7cCsYoGBb2iw1wOccvmG00sZGDsUhH3Fp-lh99M/edit?usp=sharing"
 title="Learning Log"
 style="position:absolute; top:0; left:0; width:100%; height:100%; max-width:none; border:0; transform-origin:top left;"
 frameborder="0"></iframe>
