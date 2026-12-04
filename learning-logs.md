@@ -42,45 +42,139 @@ frameborder="0"></iframe>
 
 ## Week 3
 
+<div class="learning-log-frame"
+style="position:relative; padding-bottom:129%; height:0; overflow:hidden; max-width:900px; margin:0 auto; border:1px solid #dbe7f3; border-radius:10px;">
 
+<iframe
+src="https://docs.google.com/document/d/1_Pwkg8uzp-3xgKW-VEtqDNGS54zzZboAiWBdhnCSjTg/edit?usp=sharing"
+title="Learning Log"
+style="position:absolute; top:0; left:0; width:100%; height:100%; max-width:none; border:0; transform-origin:top left;"
+frameborder="0"></iframe>
+
+</div>
 ---
 
 ## Week 4
 
+<div class="learning-log-frame"
+style="position:relative; padding-bottom:129%; height:0; overflow:hidden; max-width:900px; margin:0 auto; border:1px solid #dbe7f3; border-radius:10px;">
+
+<iframe
+src="PASTE_GOOGLE_DOC_URL_HERE"
+title="Learning Log"
+style="position:absolute; top:0; left:0; width:100%; height:100%; max-width:none; border:0; transform-origin:top left;"
+frameborder="0"></iframe>
+
+</div>
 
 ---
 
 ## Week 5
 
+<div class="learning-log-frame"
+style="position:relative; padding-bottom:129%; height:0; overflow:hidden; max-width:900px; margin:0 auto; border:1px solid #dbe7f3; border-radius:10px;">
+
+<iframe
+src="PASTE_GOOGLE_DOC_URL_HERE"
+title="Learning Log"
+style="position:absolute; top:0; left:0; width:100%; height:100%; max-width:none; border:0; transform-origin:top left;"
+frameborder="0"></iframe>
+
+</div>
 
 ---
 
 ## Week 6
+
+<div class="learning-log-frame"
+style="position:relative; padding-bottom:129%; height:0; overflow:hidden; max-width:900px; margin:0 auto; border:1px solid #dbe7f3; border-radius:10px;">
+
+<iframe
+src="PASTE_GOOGLE_DOC_URL_HERE"
+title="Learning Log"
+style="position:absolute; top:0; left:0; width:100%; height:100%; max-width:none; border:0; transform-origin:top left;"
+frameborder="0"></iframe>
+
+</div>
 
 
 ---
 
 ## Week 7
 
+<div class="learning-log-frame"
+style="position:relative; padding-bottom:129%; height:0; overflow:hidden; max-width:900px; margin:0 auto; border:1px solid #dbe7f3; border-radius:10px;">
+
+<iframe
+src="PASTE_GOOGLE_DOC_URL_HERE"
+title="Learning Log"
+style="position:absolute; top:0; left:0; width:100%; height:100%; max-width:none; border:0; transform-origin:top left;"
+frameborder="0"></iframe>
+
+</div>
+
 
 ---
 
 ## Week 8
+
+<div class="learning-log-frame"
+style="position:relative; padding-bottom:129%; height:0; overflow:hidden; max-width:900px; margin:0 auto; border:1px solid #dbe7f3; border-radius:10px;">
+
+<iframe
+src="PASTE_GOOGLE_DOC_URL_HERE"
+title="Learning Log"
+style="position:absolute; top:0; left:0; width:100%; height:100%; max-width:none; border:0; transform-origin:top left;"
+frameborder="0"></iframe>
+
+</div>
 
 
 ---
 
 ## Week 9
 
+<div class="learning-log-frame"
+style="position:relative; padding-bottom:129%; height:0; overflow:hidden; max-width:900px; margin:0 auto; border:1px solid #dbe7f3; border-radius:10px;">
+
+<iframe
+src="PASTE_GOOGLE_DOC_URL_HERE"
+title="Learning Log"
+style="position:absolute; top:0; left:0; width:100%; height:100%; max-width:none; border:0; transform-origin:top left;"
+frameborder="0"></iframe>
+
+</div>
+
 
 ---
 
 ## Week 10
 
+<div class="learning-log-frame"
+style="position:relative; padding-bottom:129%; height:0; overflow:hidden; max-width:900px; margin:0 auto; border:1px solid #dbe7f3; border-radius:10px;">
+
+<iframe
+src="PASTE_GOOGLE_DOC_URL_HERE"
+title="Learning Log"
+style="position:absolute; top:0; left:0; width:100%; height:100%; max-width:none; border:0; transform-origin:top left;"
+frameborder="0"></iframe>
+
+</div>
 
 ---
 
 ## Week 11
+
+<div class="learning-log-frame"
+style="position:relative; padding-bottom:129%; height:0; overflow:hidden; max-width:900px; margin:0 auto; border:1px solid #dbe7f3; border-radius:10px;">
+
+<iframe
+src="PASTE_GOOGLE_DOC_URL_HERE"
+title="Learning Log"
+style="position:absolute; top:0; left:0; width:100%; height:100%; max-width:none; border:0; transform-origin:top left;"
+frameborder="0"></iframe>
+
+</div>
 
 
 ---
