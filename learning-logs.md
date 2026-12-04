@@ -1,11 +1,11 @@
 ---
 layout: page
-title: CS411W Learning Logs
+title: Learning Logs
 ---
 
 
 
-This section contains the PatientPath team's weekly learning logs,
+This section contains the PatientPath team's weekly learning logs for CS411W,
 documenting individual contributions, progress, and lessons learned.
 
 ---

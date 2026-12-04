@@ -3,7 +3,6 @@ layout: page
 title: PatientPath Presentations
 ---
 
-# PatientPath Presentations
 
 This section contains the PatientPath elevator pitch along with all Feasibility and Design presentation iterations developed over the course of the project.
 

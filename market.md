@@ -3,7 +3,6 @@ layout: page
 title: Market
 ---
 
-
 ## Users / Customers
 - Healthcare providers and clinics
 - Hospitals and referral networks
