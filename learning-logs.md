@@ -23,25 +23,67 @@ frameborder="0"></iframe>
 
 </div>
 
+---
+
 ## Week 2
+
+<div class="learning-log-frame"
+style="position:relative; padding-bottom:129%; height:0; overflow:hidden; max-width:900px; margin:0 auto; border:1px solid #dbe7f3; border-radius:10px;">
+
+<iframe
+src="https://docs.google.com/document/d/1wJp4kF7ab1jOSSEEyK8ZbLlL4-eRTaYJRG2NKeO1nZg/edit?usp=sharing"
+title="Learning Log"
+style="position:absolute; top:0; left:0; width:100%; height:100%; max-width:none; border:0; transform-origin:top left;"
+frameborder="0"></iframe>
+
+</div>
+
+---
 
 ## Week 3
 
+
+---
+
 ## Week 4
+
+
+---
 
 ## Week 5
 
+
+---
+
 ## Week 6
+
+
+---
 
 ## Week 7
 
+
+---
+
 ## Week 8
+
+
+---
 
 ## Week 9
 
+
+---
+
 ## Week 10
 
+
+---
+
 ## Week 11
+
+
+---
 
 
 
