@@ -3,7 +3,6 @@ layout: page
 title: Team
 ---
 
-# Team
 
 <p style="max-width: 980px; margin: 0 auto 16px auto; opacity:.85;">
 PatientPath is developed by a multidisciplinary team focused on improving secure, reliable medical document exchange.

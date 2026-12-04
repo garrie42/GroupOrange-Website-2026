@@ -3,11 +3,12 @@ layout: page
 title: Glossary
 ---
 
-# Glossary
 
 This glossary defines technical terms and acronyms used throughout the PatientPath project.
 
 ---
+
+<br>
 
 **PCP — Primary Care Provider**  
 A healthcare professional who serves as a patient's main point of contact for general medical care and referrals to specialists.

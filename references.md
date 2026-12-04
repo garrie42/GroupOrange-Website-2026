@@ -3,7 +3,6 @@ layout: page
 title: References
 ---
 
-# References
 
 The following sources were used to support the research, technical background, and feasibility analysis for the PatientPath project.
 

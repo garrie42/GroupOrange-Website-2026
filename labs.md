@@ -3,7 +3,7 @@ layout: page
 title: Labs
 ---
 
-# Labs
+
 
 This section contains the PatientPath team's Lab 1 deliverables, including the team outline and individual submissions from each team member.
 

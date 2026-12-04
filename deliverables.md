@@ -1,9 +1,9 @@
 ---
 layout: page
-title: Deliverables
+title: Project Deliverables
 ---
 
-# Project Deliverables
+
 
 This section presents the key artifacts created during the PatientPath project's Feasibility, Design, and final presentation stages.
 These deliverables document the problem, proposed solution, system design, development plan, and prototype progress.

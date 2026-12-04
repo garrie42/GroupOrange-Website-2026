@@ -3,7 +3,7 @@ layout: page
 title: Competitive Landscape
 ---
 
-# Competitive Landscape
+
 Many EHR systems support digital exchange, but cross-organization transfer often falls back to fax.
 
 ## PatientPath position
