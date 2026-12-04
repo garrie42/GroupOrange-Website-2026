@@ -3,10 +3,64 @@ layout: page
 title: Learning Logs
 ---
 
-# Learning Logs
+# CS411W Learning Logs
 
 This section contains the PatientPath team's weekly learning logs,
 documenting individual contributions, progress, and lessons learned.
 
 ---
 
+## Week 1
+
+<div class="learning-log-frame"
+style="position:relative; padding-bottom:129%; height:0; overflow:hidden; max-width:900px; margin:0 auto; border:1px solid #dbe7f3; border-radius:10px;">
+
+<iframe
+src="https://docs.google.com/document/d/10Q1lSk74sYI6pLmIHxKDelfd9JnPd1QRhce2Q3k0AVQ/edit?usp=sharing"
+title="Learning Log"
+style="position:absolute; top:0; left:0; width:100%; height:100%; max-width:none; border:0; transform-origin:top left;"
+frameborder="0"></iframe>
+
+</div>
+
+## Week 2
+
+## Week 3
+
+## Week 4
+
+## Week 5
+
+## Week 6
+
+## Week 7
+
+## Week 8
+
+## Week 9
+
+## Week 10
+
+## Week 11
+
+
+
+
+<script>
+document.querySelectorAll(".learning-log-frame").forEach(container => {
+  const iframe = container.querySelector("iframe");
+  const documentWidth = 1000;
+
+  function fitLog() {
+    const scale = Math.min(container.clientWidth / documentWidth, 1);
+    if (scale <= 0) return;
+
+    iframe.style.width = documentWidth + "px";
+    iframe.style.height = (container.clientHeight / scale) + "px";
+    iframe.style.transform = "scale(" + scale + ")";
+  }
+
+  fitLog();
+  new ResizeObserver(fitLog).observe(container);
+});
+</script>
