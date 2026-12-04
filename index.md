@@ -240,17 +240,18 @@ Its purpose is to modernize one of the most persistent pain points in healthcare
 
 ---
 
-## External Links
-
-For more information about the university and the computer science program associated with this project:
-
-- [Old Dominion University](https://www.odu.edu)
-- [ODU Computer Science Department](https://www.cs.odu.edu)
-
----
 
 ## Project Vision
 
 PatientPath reflects a simple but important idea: patient information should move with the same urgency as patient care.
 By replacing slow, manual communication with secure digital exchange, PatientPath aims to make healthcare coordination more
 efficient, more reliable, and more patient-centered.
+
+---
+
+## External Links
+
+For more information about the university and the computer science program associated with this project:
+
+- [Old Dominion University](https://www.odu.edu)
+- [ODU Computer Science Department](https://www.cs.odu.edu)
